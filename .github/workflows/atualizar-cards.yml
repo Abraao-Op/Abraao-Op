@@ -1,0 +1,45 @@
+name: Atualizar cards do README
+
+on:
+  schedule:
+    - cron: "0 9 * * *" # todo dia, 06:00 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-cards
+  cancel-in-progress: true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Card de estatísticas
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20Abra%C3%A3o%20no%20GitHub&title_color=2f7bff&icon_color=a855f7&text_color=c9d1d9&bg_color=0d1117&border_color=30363d
+          path: assets/cards/estatisticas.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Gráfico de contribuições
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: bg_color=0d1117&hide_border=true&custom_title=Gr%C3%A1fico%20de%20contribui%C3%A7%C3%B5es%20do%20Abra%C3%A3o&area=true&area_color=2f7bff&title_color=2f7bff&line=2f7bff&point=a855f7&color=8b949e&theme=high-contrast
+          output_path: assets/cards/grafico-contribuicoes.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Salvar cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cards/estatisticas.svg assets/cards/grafico-contribuicoes.svg
+          git commit -m "Atualiza cards do README" || exit 0
+          git push
