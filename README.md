@@ -13,6 +13,7 @@
   <img src="https://komarev.com/ghpvc/?username=Abraao-Op&label=visitas&color=1e1b4b&style=for-the-badge&labelColor=0d1117" alt="Contador de visitas"/>
   <img src="https://img.shields.io/badge/AJcred-dev-1e1b4b?style=for-the-badge&labelColor=0d1117" alt="Dev na AJcred"/>
   <img src="https://img.shields.io/badge/automação-RPA-1e1b4b?style=for-the-badge&labelColor=0d1117" alt="Automação RPA"/>
+  <a href="https://portifolio-three-azure-14.vercel.app/"><img src="https://img.shields.io/badge/portfólio-online-1e1b4b?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfólio online"/></a>
 </div>
 
 <!-- QUEM SOU EU -->
@@ -29,7 +30,7 @@
 
 <p>Também uso IA no meu fluxo, principalmente pra revisar código e caçar bug.</p>
 
-<p>Quer trocar ideia sobre automação? Me chama aqui embaixo.</p>
+<p>Meu portfólio está em <a href="https://portifolio-three-azure-14.vercel.app/"><b>portifolio-three-azure-14.vercel.app</b></a>. Quer trocar ideia sobre automação? Me chama aqui embaixo.</p>
 
 ```python
 abraao = {
