@@ -88,4 +88,3 @@ abraao = {
 <br>
 
 <img src="assets/linha-neon.svg" width="100%" height="3" alt=""/>
-&base=100
