@@ -8,12 +8,12 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Estat&#237;sticas do Abra&#227;o no GitHub, Rank: C</title>
-        <desc id="descId">Total de estrelas: 0, Total de Commits  : 2, Total de PRs: 2, Total de Issues: 0, Contribuiu para (ano passado): 0</desc>
+        <title id="titleId">Estat&#237;sticas no GitHub, Rank: C</title>
+        <desc id="descId">Total de estrelas: 0, Total de Commits  : 3, Total de PRs: 3, Total de Issues: 0, Contribuiu para (ano passado): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #2f7bff;
+            fill: #60a5fa;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -22,7 +22,7 @@
           }
           
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #c9d1d9;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #e6edf3;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -33,7 +33,7 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6edf3;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
@@ -51,13 +51,13 @@
     }
 
     .rank-circle-rim {
-      stroke: #2f7bff;
+      stroke: #60a5fa;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #2f7bff;
+      stroke: #60a5fa;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 249.55124323008795;
+        stroke-dashoffset: 248.68088847478458;
       }
     }
   
@@ -105,6 +105,13 @@
         
         <defs>
           
+          <linearGradient
+            id="gradient"
+            gradientTransform="rotate(135)"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop offset="0%" stop-color="#0d1117" />,<stop offset="100%" stop-color="#1e1b4b" />
+          </linearGradient>
           
         </defs>
         
@@ -114,11 +121,11 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="4.5"
+          rx="10"
           height="99%"
-          stroke="#30363d"
+          stroke="#312e81"
           width="466"
-          fill="#0d1117"
+          fill="url(#gradient)"
           stroke-opacity="1"
         />
 
@@ -133,7 +140,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Estat&#237;sticas do Abra&#227;o no GitHub</text>
+      >Estat&#237;sticas no GitHub</text>
     </g>
       </g>
     
@@ -184,7 +191,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >2</text>
+      >3</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +206,7 @@
         x="274.01"
         y="12.5"
         data-testid="prs"
-      >2</text>
+      >3</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
